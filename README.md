@@ -14,11 +14,11 @@ I enjoy working across the entire development lifecycle, from understanding a pr
 
 ## Featured Projects
 
-| Project | Description |
-| --- | --- |
-| [OtoMeasure](https://github.com/irfanjesia/otomeasure) | Browser-based tympanic membrane measurement tool. |
-| [Portfolio](https://github.com/irfanjesia/portfolio) | Personal engineering portfolio and technical case studies. |
-| [Influenzilla](https://github.com/irfanjesia/influenzilla) | Design-to-code frontend implementation. |
+| Project | Description | Links |
+| --- | --- | --- |
+| **OtoMeasure** | Browser-based tool for tympanic membrane perforation measurement through image annotation. | [Source](https://github.com/irfanjesia/otomeasure) · [Live](https://irfanjesia.github.io/otomeasure/) |
+| **Portfolio** | Personal engineering portfolio and technical case studies. | [Source](https://github.com/irfanjesia/portfolio) · [Live](https://irfanjesia.github.io/portfolio/) |
+| **Influenzilla** | Design-to-code frontend implementation. | [Source](https://github.com/irfanjesia/influenzilla) · [Live](https://irfanjesia.github.io/influenzilla/) |
 
 ## Technical Expertise
 
