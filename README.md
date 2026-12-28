@@ -1,16 +1,31 @@
-## Hi there 👋
+# Irfan Jesia Abyakta
 
-<!--
-**irfanjesia/irfanjesia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Fullstack Developer**
 
-Here are some ideas to get you started:
+Building thoughtful, reliable digital products through frontend craftsmanship and backend engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://irfanjesia.github.io/portfolio/) · [LinkedIn](https://linkedin.com/in/irfanjesia)
+
+## About
+
+I'm a fullstack developer based in Indonesia with a background in Information Systems. My experience spans enterprise applications, freelance development, and independent software products.
+
+I enjoy working across the entire development lifecycle, from understanding a problem and shaping the user experience to developing, integrating, and delivering the solution.
+
+## Featured Projects
+
+| Project | Description |
+| --- | --- |
+| [OtoMeasure](https://github.com/irfanjesia/otomeasure) | Browser-based tympanic membrane measurement tool. |
+| [Portfolio](https://github.com/irfanjesia/portfolio) | Personal engineering portfolio and technical case studies. |
+| [Influenzilla](https://github.com/irfanjesia/influenzilla) | Design-to-code frontend implementation. |
+
+## Technical Expertise
+
+- **Frontend:** TypeScript, JavaScript, React, Angular, Vue, Tailwind CSS
+- **Backend:** Java, Spring Boot, Node.js, PHP, REST APIs
+- **Database & Tools:** SQL, Git, GitHub Actions, Vite
+
+---
+
+Always learning, building, and refining.
