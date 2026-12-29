@@ -29,10 +29,6 @@ I enjoy working across the entire development lifecycle, from understanding a pr
 - **Testing & Tools:** Jest, React Testing Library, Postman, Git, GitHub Actions, Vite
 - **Additional Experience:** Vue.js, PHP, Java, Spring Boot
 
-- **Frontend:** TypeScript, JavaScript, React, Angular, Vue, Tailwind CSS
-- **Backend:** Java, Spring Boot, Node.js, PHP, REST APIs
-- **Database & Tools:** SQL, Git, GitHub Actions, Vite
-
 ---
 
 Always learning, building, and refining.
