@@ -22,6 +22,13 @@ I enjoy working across the entire development lifecycle, from understanding a pr
 
 ## Technical Expertise
 
+- **Frontend:** React, TypeScript, JavaScript, Redux, Tailwind CSS, Micro-Frontends
+- **Backend:** Node.js, NestJS, Express.js, REST APIs, Microservices
+- **Database:** MySQL, Redis, MongoDB, TypeORM
+- **Cloud & Integration:** AWS, AWS Lambda, Amazon SQS, Google Maps API, SOAP
+- **Testing & Tools:** Jest, React Testing Library, Postman, Git, GitHub Actions, Vite
+- **Additional Experience:** Vue.js, PHP, Java, Spring Boot
+
 - **Frontend:** TypeScript, JavaScript, React, Angular, Vue, Tailwind CSS
 - **Backend:** Java, Spring Boot, Node.js, PHP, REST APIs
 - **Database & Tools:** SQL, Git, GitHub Actions, Vite
